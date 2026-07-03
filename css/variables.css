@@ -1,0 +1,35 @@
+/* ===============================
+   DESIGN VARIABLES
+================================== */
+
+:root{
+
+    /* Colors */
+
+    --bg:#07111F;
+
+    --text:#F8FAFC;
+
+    --text-light:#CBD5E1;
+
+    --primary:#3B82F6;
+
+    --glass:rgba(255,255,255,.08);
+
+    --glass-border:rgba(255,255,255,.12);
+
+    --shadow:0 20px 60px rgba(0,0,0,.35);
+
+    /* Typography */
+
+    --font:"Inter",sans-serif;
+
+    /* Radius */
+
+    --radius:22px;
+
+    /* Transition */
+
+    --transition:.35s ease;
+
+}

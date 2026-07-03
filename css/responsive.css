@@ -1,0 +1,240 @@
+/* ==========================================
+   STORY SECTION
+========================================== */
+
+@media(max-width:900px){
+
+.story-grid{
+
+grid-template-columns:1fr;
+
+gap:50px;
+
+}
+
+.story-header{
+
+text-align:center;
+
+}
+
+.story-header h2{
+
+font-size:42px;
+
+margin:auto;
+
+}
+
+.story-image{
+
+order:-1;
+
+}
+
+.story-text{
+
+text-align:center;
+
+}
+
+}
+/* ==========================================
+   TIMELINE
+========================================== */
+
+@media(max-width:900px){
+
+.timeline::before{
+
+left:20px;
+
+}
+
+.timeline-item{
+
+width:100%;
+
+padding-left:60px !important;
+
+padding-right:0 !important;
+
+margin-left:0 !important;
+
+}
+
+.timeline-item.left{
+
+justify-content:flex-start;
+
+}
+
+.timeline-item::before{
+
+left:10px !important;
+
+right:auto;
+
+}
+
+.section-title h2{
+
+font-size:40px;
+
+}
+
+}
+/* ==========================================
+   STATISTICS
+========================================== */
+
+@media(max-width:900px){
+
+.stats-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.stats-header h2{
+
+font-size:42px;
+
+}
+
+.stat-number{
+
+font-size:58px;
+
+}
+
+}
+/* ==========================================
+   MOMENTS
+========================================== */
+
+@media(max-width:900px){
+
+.moment{
+
+grid-template-columns:1fr;
+
+gap:40px;
+
+}
+
+.reverse{
+
+grid-template-columns:1fr;
+
+}
+
+.reverse .moment-image,
+
+.reverse .moment-content{
+
+order:unset;
+
+}
+
+.moment-content{
+
+padding-left:0;
+
+}
+
+.moment-content::before{
+
+display:none;
+
+}
+
+.moment-content h3{
+
+font-size:36px;
+
+}
+
+}
+/* ==========================================
+   LETTER
+========================================== */
+
+@media(max-width:900px){
+
+    .letter{
+
+        padding:40px 30px;
+
+    }
+
+    .letter-container h2{
+
+        font-size:40px;
+
+    }
+
+    .letter-opening{
+
+        font-size:24px;
+
+    }
+
+    .signature h3{
+
+        font-size:28px;
+
+    }
+
+}
+/* ==========================================
+   FOOTER
+========================================== */
+
+@media(max-width:900px){
+
+.footer-quote p{
+
+font-size:32px;
+
+}
+
+.footer-bottom{
+
+flex-direction:column;
+
+text-align:center;
+
+}
+
+}
+@media(max-width:900px){
+
+.social-links{
+
+justify-content:center;
+
+}
+
+}
+@media(max-width:768px){
+
+.intro-content h1{
+
+font-size:56px;
+
+}
+
+.intro-author{
+
+font-size:26px;
+
+}
+
+.loading-line{
+
+width:220px;
+
+}
+
+}
